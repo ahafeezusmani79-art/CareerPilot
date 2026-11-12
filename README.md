@@ -8,6 +8,8 @@ CareerPilot helps users organize their career journey through AI-powered career 
 
 📂 **GitHub Repository:** https://github.com/ahafeezusmani79-art/CareerPilot
 
+🎥 **Demo Video:** [Watch the CareerPilot Demo](https://youtu.be/sW-1TAxWWVs)
+
 ---
 
 ## ✨ Features
